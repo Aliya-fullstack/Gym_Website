@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRONFORGE GYM — Forge Your Legacy</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700;900&display=swap"
+    rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Belleza&family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Foundation:wght@400..700&family=Edu+QLD+Hand:wght@400..700&family=Girassol&family=Imperial+Script&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Jost:ital,wght@0,100..900;1,100..900&family=League+Spartan:wght@100..900&family=Libertinus+Keyboard&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Londrina+Outline&family=Lovers+Quarrel&family=Momo+Signature&family=Neonderthaw&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Radio+Canada:ital,wght@0,300..700;1,300..700&family=Rakkas&family=Rouge+Script&family=Sansita+Swashed:wght@300..900&family=Story+Script&family=Yeseva+One&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon"><i class="fas fa-dumbbell"></i></span>
+        <span class="logo-text">Canvas<span class="red">Fit</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#membership" class="nav-link">Membership</a></li>
+        <li><a href="#trainers" class="nav-link">Trainers</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#membership" class="nav-cta">Join Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="image-box">
+      <img src="img1.jpg" alt="">
+    </div>
+    <div class="text-hero ">
+      <h1 class="gradient-text">Transform Your Body</h1>
+      <h2 class="gradient-text">Transform Your Life</h2>
+      <h3>Your fitness journey starts here — no excuses, just results.</h3>
+      <button class="view-btn">View Plans</button>
+      <button class="contactus-btn">Conatct Us</button>
+    </div>
+  </section>
+
+  <section id="services" class="services section-padding">
+    <h2 class="section-title">Our Services</h2>
+    <div class="container grid">
+      <div class="service-card reveal">
+        <i data-lucide="user"></i>
+        <h3>Personal Training</h3>
+        <p>One-on-one sessions tailored to your specific goals and biology.</p>
+      </div>
+      <div class="service-card reveal">
+        <i data-lucide="users"></i>
+        <h3>Group Classes</h3>
+        <p>Energizing group workouts ranging from HIIT to Zumba.</p>
+      </div>
+      <div class="service-card reveal">
+        <i data-lucide="apple"></i>
+        <h3>Nutrition Guidance</h3>
+        <p>Custom meal plans to fuel your workouts and recovery.</p>
+      </div>
+      <div class="service-card reveal">
+        <i data-lucide="activity"></i>
+        <h3>Fitness Assessment</h3>
+        <p>Regular body composition scans and performance tracking.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="membership" class="membership section-padding">
+    <h2 class="section-title">Membership Plans</h2>
+    <div class="container grid">
+      <div class="plan-card reveal">
+        <h3>Basic</h3>
+        <div class="price">$29<span>/mo</span></div>
+        <ul>
+          <li>Gym Floor Access</li>
+          <li>Locker Room</li>
+          <li>1 Fitness Assessment</li>
+        </ul>
+        <button class="btn btn-secondary">Select Plan</button>
+      </div>
+      <div class="plan-card popular reveal">
+        <div class="badge">Most Popular</div>
+        <h3>Standard</h3>
+        <div class="price">$49<span>/mo</span></div>
+        <ul>
+          <li>All Basic Features</li>
+          <li>Group Classes</li>
+          <li>Personal Trainer (2/mo)</li>
+        </ul>
+        <button class="btn btn-primary">Select Plan</button>
+      </div>
+      <div class="plan-card reveal">
+        <h3>Premium</h3>
+        <div class="price">$89<span>/mo</span></div>
+        <ul>
+          <li>Unlimited Access</li>
+          <li>Free Nutrition Plan</li>
+          <li>Private Sauna & Spa</li>
+        </ul>
+        <button class="btn btn-secondary">Select Plan</button>
+      </div>
+    </div>
+  </section>
+  <section class="trainer-section">
+    <section id="features">
+      <div class="features-header reveal">
+
+        <h2 class="section-title" id="trainers">Trainers</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feat-card reveal" style="transition-delay:.05s">
+          <img src="gym_trainer_img1.png" alt="" style="border: solid white 1px;">
+        </div>
+        <div class="feat-card reveal" style="transition-delay:.1s">
+          <img src="gym_trainer_img2.png" alt="" style="height: 340px; border: solid white 1px;">
+        </div>
+        <div class="feat-card reveal" style="transition-delay:.15s">
+          <img src="gym_trainer_img3.png" alt="" style="height: 340px; width: 300px; border: solid white 1px;">
+        </div>
+        <div class="feat-card reveal" style="transition-delay:.2s">
+          <img src="gym_trainer_img4.png" alt="" style="height: 340px; width: 300px; border: solid white 1px;">
+        </div>
+      </div>
+    </section>
+  </section>
+  <section id="contact" class="contact section-padding">
+
+    <h2 class="section-title" id="trainers">Get In Touch</h2>
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <p><i class="fa-solid fa-location-dot" style="color: white;"></i> 123 Fitness Ave, Muscle City, MC 54321</p>
+        <p><i class="fa-solid fa-phone" style="color: white;"></i> +1 (555) 000-IRON</p>
+        <p><i class="fa-solid fa-envelope" style="color: white;"></i> CanvasFit@gmail.com</p>
+      </div>
+      <form class="contact-form reveal">
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message" rows="5" required></textarea>
+        <button type="submit" class="btn btns btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="nav-logo footer-logo">
+              <span class="logo-icon"><i class="fas fa-dumbbell"></i></span>
+              <span class="logo-text">Canvas<span class="red">Fit</span></span>
+            </a>
+            <p class="footer-tagline">We don't just build bodies. We forge champions.</p>
+            <div class="footer-socials">
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+              <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+          </div>
+          <div class="footer-links-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#facilities">Facilities</a></li>
+              <li><a href="#membership">Membership</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h4>Programs</h4>
+            <ul>
+              <li><a href="#services">Personal Training</a></li>
+              <li><a href="#services">Group Classes</a></li>
+              <li><a href="#services">Yoga & Wellness</a></li>
+              <li><a href="#services">Nutrition Plans</a></li>
+              <li><a href="#trainers">Meet Trainers</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h4>Newsletter</h4>
+            <p class="newsletter-text">Get tips, plans, and exclusive offers delivered weekly.</p>
+            <div class="newsletter-form">
+              <input type="email" placeholder="Your email..." />
+              <button><i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 CanvasFit GYM. All rights reserved. Forged with <span class="red">❤</span> and Iron.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
